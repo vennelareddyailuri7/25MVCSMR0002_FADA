@@ -1,0 +1,72 @@
+[
+    {
+        "roll_no": 1,
+        "name": "Aarav Sharma",
+        "marks": [
+            85,
+            90,
+            78
+        ],
+        "total": 253,
+        "percentage": 84.33,
+        "grade": "A",
+        "email": "Sincere@april.biz",
+        "city": "Gwenborough"
+    },
+    {
+        "roll_no": 2,
+        "name": "Priya Nair",
+        "marks": [
+            72,
+            88,
+            91
+        ],
+        "total": 251,
+        "percentage": 83.67,
+        "grade": "A",
+        "email": "Shanna@melissa.tv",
+        "city": "Wisokyburgh"
+    },
+    {
+        "roll_no": 3,
+        "name": "Rahul Verma",
+        "marks": [
+            55,
+            63,
+            70
+        ],
+        "total": 188,
+        "percentage": 62.67,
+        "grade": "C",
+        "email": "Nathan@yesenia.net",
+        "city": "McKenziehaven"
+    },
+    {
+        "roll_no": 4,
+        "name": "Sneha Iyer",
+        "marks": [
+            92,
+            95,
+            89
+        ],
+        "total": 276,
+        "percentage": 92.0,
+        "grade": "A+",
+        "email": "Julianne.OConner@kory.org",
+        "city": "South Elvis"
+    },
+    {
+        "roll_no": 5,
+        "name": "Karan Mehta",
+        "marks": [
+            40,
+            49,
+            58
+        ],
+        "total": 147,
+        "percentage": 49.0,
+        "grade": "D",
+        "email": "Lucio_Hettinger@annie.ca",
+        "city": "Roscoeview"
+    }
+]
